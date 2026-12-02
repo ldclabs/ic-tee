@@ -19,7 +19,7 @@ strip = true
 opt-level = 's'
 
 [workspace.package]
-version = "0.8.1"
+version = "0.8.2"
 edition = "2021"
 repository = "https://github.com/ldclabs/ic-tee"
 keywords = ["tee", "canister", "icp", "nitro"]
@@ -39,13 +39,13 @@ axum = { version = "0.8", features = [
 axum-core = "0.5"
 axum-server = { version = "0.8", features = ["tls-rustls"] }
 arc-swap = "1.9"
-http = "1.5"
+http = "1.6"
 bytes = "1"
 base64 = "0.23"
 clap = { version = "4.6", features = ["derive"] }
 candid = "0.10"
 cbor2 = "1"
-cose2 = "0.6"
+cose2 = "0.7"
 hex = "0.4"
 serde = "1"
 serde_json = "1"
@@ -60,7 +60,7 @@ ic_auth_verifier = { version = "0.10" }
 ic-stable-structures = "0.7"
 ic-canister-sig-creation = "1"
 ic-certification = "3"
-ic-agent = "0.49"
+ic-agent = "0.50"
 ic_cose_types = "0.12"
 ic_cose = "0.12"
 x509-parser = { version = "0.18" }
